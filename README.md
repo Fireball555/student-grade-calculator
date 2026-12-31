@@ -1,2 +1,4 @@
-# student-grade-calculator
-Python program that converts marks to grades
+# Student Grade Calculator
+Converts marks to letter grades and prints the average.
+
+Run: `python3 grade_calculator.py`
